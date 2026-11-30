@@ -84,7 +84,7 @@
 <tr>
 <td align="center" valign="middle" width="33%" height="32"><sub>❤️ 189 &nbsp;&bull;&nbsp; 💬 96</sub></td>
 <td align="center" valign="middle" width="33%" height="32"><sub>❤️ 204 &nbsp;&bull;&nbsp; 💬 186</sub></td>
-<td align="center" valign="middle" width="33%" height="32"><sub>❤️ 217 &nbsp;&bull;&nbsp; 💬 114</sub></td>
+<td align="center" valign="middle" width="33%" height="32"><sub>❤️ 220 &nbsp;&bull;&nbsp; 💬 115</sub></td>
 </tr>
 </table>
 <p align="right">
