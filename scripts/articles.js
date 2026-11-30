@@ -9,7 +9,20 @@ const PLACEHOLDER =
   "https://raw.githubusercontent.com/github/explore/main/topics/devto/devto.png";
 
 /**
- * Returns a resized DEV.to cover image.
+ * Returns the best available image for an article.
+ * Handles normal articles, video posts, and image-less posts.
+ */
+function getArticleImage(article) {
+  return (
+    article.cover_image ||
+    article.social_image ||
+    article.main_image ||
+    PLACEHOLDER
+  );
+}
+
+/**
+ * Resizes DEV.to-generated images.
  */
 function imageUrl(url) {
   if (!url) {
@@ -23,7 +36,7 @@ function imageUrl(url) {
 }
 
 /**
- * Escapes text before inserting it into HTML.
+ * Escapes values before inserting into HTML.
  */
 function escapeHtml(value = "") {
   return String(value)
@@ -35,7 +48,7 @@ function escapeHtml(value = "") {
 }
 
 /**
- * Shortens long article titles so the cards stay aligned.
+ * Truncates long titles.
  */
 function truncateTitle(title, maxLength = MAX_TITLE_LENGTH) {
   const normalizedTitle = String(title || "").trim();
@@ -64,9 +77,11 @@ function truncateTitle(title, maxLength = MAX_TITLE_LENGTH) {
  * Converts an article into safe display values.
  */
 function formatArticle(article) {
+  const bestImage = getArticleImage(article);
+
   return {
     url: escapeHtml(article.url),
-    image: escapeHtml(imageUrl(article.cover_image)),
+    image: escapeHtml(imageUrl(bestImage)),
     fullTitle: escapeHtml(article.title),
     displayTitle: escapeHtml(
       truncateTitle(article.title)
@@ -84,47 +99,66 @@ function formatArticle(article) {
 }
 
 /**
- * Builds the three-column GitHub-compatible article table.
- *
- * The table keeps the requested structure:
- *   Row 1: cover images
- *   Row 2: article titles
- *   Row 3: publication and reading details
- *   Row 4: reactions and comments
- *
- * Images use width="100%" so they shrink with their table cells.
- *
- * Do not add blank lines inside the HTML table. GitHub Markdown
- * can display HTML as text if blank lines interrupt the block.
+ * Creates a GitHub-compatible article table.
  */
 function buildArticleTable(articles) {
-  const formattedArticles = articles.map(formatArticle);
+  const formattedArticles =
+    articles.map(formatArticle);
 
   const imageCells = formattedArticles
     .map(
-      (article) =>
-        `<td align="center" valign="middle" width="33%"><a href="${article.url}"><img src="${article.image}" alt="${article.fullTitle}" width="100%"></a></td>`
+      (article) => `
+<td align="center" valign="middle" width="33%">
+  <a href="${article.url}">
+    <img
+      src="${article.image}"
+      alt="${article.fullTitle}"
+      width="100%"
+    />
+  </a>
+</td>`.trim()
     )
     .join("\n");
 
   const titleCells = formattedArticles
     .map(
-      (article) =>
-        `<td align="center" valign="top" width="33%" height="72"><strong><a href="${article.url}" title="${article.fullTitle}">${article.displayTitle}</a></strong></td>`
+      (article) => `
+<td align="center" valign="top" width="33%" height="72">
+  <strong>
+    <a
+      href="${article.url}"
+      title="${article.fullTitle}"
+    >
+      ${article.displayTitle}
+    </a>
+  </strong>
+</td>`.trim()
     )
     .join("\n");
 
   const detailCells = formattedArticles
     .map(
-      (article) =>
-        `<td align="center" valign="middle" width="33%" height="32"><sub>📅 ${article.publishDate} &nbsp;&bull;&nbsp; ⏱️ ${article.readingTime} min read</sub></td>`
+      (article) => `
+<td align="center" valign="middle" width="33%" height="32">
+  <sub>
+    📅 ${article.publishDate}
+    &nbsp;•&nbsp;
+    ⏱️ ${article.readingTime} min read
+  </sub>
+</td>`.trim()
     )
     .join("\n");
 
   const engagementCells = formattedArticles
     .map(
-      (article) =>
-        `<td align="center" valign="middle" width="33%" height="32"><sub>❤️ ${article.reactions} &nbsp;&bull;&nbsp; 💬 ${article.comments}</sub></td>`
+      (article) => `
+<td align="center" valign="middle" width="33%" height="32">
+  <sub>
+    ❤️ ${article.reactions}
+    &nbsp;•&nbsp;
+    💬 ${article.comments}
+  </sub>
+</td>`.trim()
     )
     .join("\n");
 
@@ -147,40 +181,53 @@ function buildArticleTable(articles) {
 }
 
 /**
- * Retrieves the latest articles and updates README.md.
+ * Fetches latest DEV.to articles.
  */
-async function updateReadme() {
+async function fetchArticles() {
   const apiUrl =
-    "https://dev.to/api/articles" +
-    `?username=${encodeURIComponent(USERNAME)}` +
-    `&per_page=${COUNT}`;
+    `https://dev.to/api/articles?username=${encodeURIComponent(
+      USERNAME
+    )}&per_page=${COUNT}`;
 
   const response = await fetch(apiUrl, {
     headers: {
-      Accept: "application/vnd.forem.api-v1+json",
-      "User-Agent": `${USERNAME}-github-readme`,
+      Accept:
+        "application/vnd.forem.api-v1+json",
+      "User-Agent":
+        `${USERNAME}-github-readme`,
     },
   });
 
   if (!response.ok) {
     throw new Error(
-      "DEV.to API request failed: " +
-        `${response.status} ${response.statusText}`
+      `DEV.to API request failed: ${response.status} ${response.statusText}`
     );
   }
 
-  const articles = await response.json();
+  return response.json();
+}
 
-  if (!Array.isArray(articles) || articles.length === 0) {
-    console.log("No articles found. README unchanged.");
+/**
+ * Updates README.md
+ */
+async function updateReadme() {
+  const articles = await fetchArticles();
+
+  if (
+    !Array.isArray(articles) ||
+    articles.length === 0
+  ) {
+    console.log(
+      "No articles found. README unchanged."
+    );
     return;
   }
 
-  const selectedArticles = articles.slice(0, COUNT);
+  const selectedArticles =
+    articles.slice(0, COUNT);
 
-  const articleTable = buildArticleTable(
-    selectedArticles
-  );
+  const articleTable =
+    buildArticleTable(selectedArticles);
 
   const articleSection = [
     "<!-- ARTICLES:START -->",
@@ -193,7 +240,7 @@ async function updateReadme() {
 
   if (!fs.existsSync(README_PATH)) {
     throw new Error(
-      `${README_PATH} was not found in the current directory.`
+      `${README_PATH} was not found.`
     );
   }
 
@@ -207,10 +254,13 @@ async function updateReadme() {
 
   if (!markerPattern.test(readme)) {
     throw new Error(
-      "Article markers were not found in README.md.\n\n" +
-        "Add these markers where the articles should appear:\n\n" +
-        "<!-- ARTICLES:START -->\n" +
-        "<!-- ARTICLES:END -->"
+      [
+        "Article markers not found in README.md.",
+        "",
+        "Add:",
+        "<!-- ARTICLES:START -->",
+        "<!-- ARTICLES:END -->",
+      ].join("\n")
     );
   }
 
@@ -221,7 +271,7 @@ async function updateReadme() {
 
   if (updatedReadme === readme) {
     console.log(
-      "No article changes detected. README unchanged."
+      "No changes detected. README unchanged."
     );
     return;
   }
@@ -233,13 +283,14 @@ async function updateReadme() {
   );
 
   console.log(
-    `✅ Wrote ${selectedArticles.length} ` +
-      `article card(s) to ${README_PATH}`
+    `✅ Updated README with ${selectedArticles.length} article(s).`
   );
 }
 
 updateReadme().catch((error) => {
-  console.error("❌ Failed to update README.md");
-  console.error(error.message);
-  process.exitCode = 1;
+  console.error(
+    "❌ Failed to update README"
+  );
+  console.error(error);
+  process.exit(1);
 });
