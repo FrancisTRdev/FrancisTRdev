@@ -153,9 +153,9 @@
 <tr>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>
-    ❤️ 117
+    ❤️ 121
     &nbsp;•&nbsp;
-    💬 26
+    💬 29
   </sub>
 </td>
 <td align="center" valign="middle" width="33%" height="32">
