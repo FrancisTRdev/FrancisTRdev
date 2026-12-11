@@ -13,7 +13,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: FrancisTRdev/Contribution-Village@V1
+
+      # NEW: find the latest Contribution Village release
+      - id: latest
+        run: echo "tag=$(curl -s https://api.github.com/repos/FrancisTRdev/Contribution-Village/releases/latest | jq -r .tag_name)" >> "$GITHUB_OUTPUT"
+
+      # NEW: download that release
+      - uses: actions/checkout@v7
+        with:
+          repository: FrancisTRdev/Contribution-Village
+          ref: ${{ steps.latest.outputs.tag }}
+          path: .village-action
+
+      - uses: ./.village-action   # replaces FrancisTRdev/Contribution-Village@V1
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
