@@ -68,6 +68,15 @@
 <table width="100%" cellpadding="10" cellspacing="0">
 <tr>
 <td align="center" valign="middle" width="33%">
+  <a href="https://dev.to/devengers/help-us-develop-a-resource-list-api-for-developers-16hm">
+    <img
+      src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs8g5rfoa5b9bgt61u7pv.jpg"
+      alt="Help us Develop a Resource List API for Developers!"
+      width="100%"
+    />
+  </a>
+</td>
+<td align="center" valign="middle" width="33%">
   <a href="https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55">
     <img
       src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F56pz7jx3wos52f74f9z7.jpg"
@@ -85,17 +94,18 @@
     />
   </a>
 </td>
-<td align="center" valign="middle" width="33%">
-  <a href="https://dev.to/francistrdev/what-are-you-grateful-for-this-thanksgiving-4570">
-    <img
-      src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzntffl3aqhcpzp0tgfvb.webp"
-      alt="What are you Grateful for this Thanksgiving?"
-      width="100%"
-    />
-  </a>
-</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%" height="72">
+  <strong>
+    <a
+      href="https://dev.to/devengers/help-us-develop-a-resource-list-api-for-developers-16hm"
+      title="Help us Develop a Resource List API for Developers!"
+    >
+      Help us Develop a Resource List API for Developers!
+    </a>
+  </strong>
+</td>
 <td align="center" valign="top" width="33%" height="72">
   <strong>
     <a
@@ -116,18 +126,15 @@
     </a>
   </strong>
 </td>
-<td align="center" valign="top" width="33%" height="72">
-  <strong>
-    <a
-      href="https://dev.to/francistrdev/what-are-you-grateful-for-this-thanksgiving-4570"
-      title="What are you Grateful for this Thanksgiving?"
-    >
-      What are you Grateful for this Thanksgiving?
-    </a>
-  </strong>
-</td>
 </tr>
 <tr>
+<td align="center" valign="middle" width="33%" height="32">
+  <sub>
+    📅 Dec 15
+    &nbsp;•&nbsp;
+    ⏱️ 2 min read
+  </sub>
+</td>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>
     📅 Dec 7
@@ -142,15 +149,15 @@
     ⏱️ 2 min read
   </sub>
 </td>
-<td align="center" valign="middle" width="33%" height="32">
-  <sub>
-    📅 Nov 23
-    &nbsp;•&nbsp;
-    ⏱️ 2 min read
-  </sub>
-</td>
 </tr>
 <tr>
+<td align="center" valign="middle" width="33%" height="32">
+  <sub>
+    ❤️ 87
+    &nbsp;•&nbsp;
+    💬 26
+  </sub>
+</td>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>
     ❤️ 152
@@ -163,13 +170,6 @@
     ❤️ 119
     &nbsp;•&nbsp;
     💬 32
-  </sub>
-</td>
-<td align="center" valign="middle" width="33%" height="32">
-  <sub>
-    ❤️ 189
-    &nbsp;•&nbsp;
-    💬 96
   </sub>
 </td>
 </tr>
