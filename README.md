@@ -68,6 +68,15 @@
 <table width="100%" cellpadding="10" cellspacing="0">
 <tr>
 <td align="center" valign="middle" width="33%">
+  <a href="https://dev.to/francistrdev/francistrdev-will-return-2icj">
+    <img
+      src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F86myasotwrxpon58salt.png"
+      alt="FrancisTRdev Will Return..."
+      width="100%"
+    />
+  </a>
+</td>
+<td align="center" valign="middle" width="33%">
   <a href="https://dev.to/devengers/help-us-develop-a-resource-list-api-for-developers-16hm">
     <img
       src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs8g5rfoa5b9bgt61u7pv.jpg"
@@ -85,17 +94,18 @@
     />
   </a>
 </td>
-<td align="center" valign="middle" width="33%">
-  <a href="https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml">
-    <img
-      src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs60130iq31uaqfzgp98r.png"
-      alt="🗓️ Monthly Dev Report: November 2026"
-      width="100%"
-    />
-  </a>
-</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%" height="72">
+  <strong>
+    <a
+      href="https://dev.to/francistrdev/francistrdev-will-return-2icj"
+      title="FrancisTRdev Will Return..."
+    >
+      FrancisTRdev Will Return...
+    </a>
+  </strong>
+</td>
 <td align="center" valign="top" width="33%" height="72">
   <strong>
     <a
@@ -116,18 +126,15 @@
     </a>
   </strong>
 </td>
-<td align="center" valign="top" width="33%" height="72">
-  <strong>
-    <a
-      href="https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml"
-      title="🗓️ Monthly Dev Report: November 2026"
-    >
-      🗓️ Monthly Dev Report: November 2026
-    </a>
-  </strong>
-</td>
 </tr>
 <tr>
+<td align="center" valign="middle" width="33%" height="32">
+  <sub>
+    📅 Dec 23
+    &nbsp;•&nbsp;
+    ⏱️ 1 min read
+  </sub>
+</td>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>
     📅 Dec 15
@@ -142,34 +149,27 @@
     ⏱️ 4 min read
   </sub>
 </td>
-<td align="center" valign="middle" width="33%" height="32">
-  <sub>
-    📅 Nov 30
-    &nbsp;•&nbsp;
-    ⏱️ 2 min read
-  </sub>
-</td>
 </tr>
 <tr>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>
-    ❤️ 100
+    ❤️ 63
+    &nbsp;•&nbsp;
+    💬 13
+  </sub>
+</td>
+<td align="center" valign="middle" width="33%" height="32">
+  <sub>
+    ❤️ 106
     &nbsp;•&nbsp;
     💬 31
   </sub>
 </td>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>
-    ❤️ 153
+    ❤️ 154
     &nbsp;•&nbsp;
     💬 45
-  </sub>
-</td>
-<td align="center" valign="middle" width="33%" height="32">
-  <sub>
-    ❤️ 119
-    &nbsp;•&nbsp;
-    💬 32
   </sub>
 </td>
 </tr>
