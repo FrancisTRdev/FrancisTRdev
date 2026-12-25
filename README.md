@@ -153,7 +153,7 @@
 <tr>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>
-    ❤️ 63
+    ❤️ 68
     &nbsp;•&nbsp;
     💬 13
   </sub>
