@@ -68,6 +68,15 @@
 <table width="100%" cellpadding="10" cellspacing="0">
 <tr>
 <td align="center" valign="middle" width="33%">
+  <a href="https://dev.to/francistrdev/monthly-dev-report-grand-finale-343a">
+    <img
+      src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0vx1y603j3zbbbczgnv3.jpg"
+      alt="Monthly Dev Report: GRAND FINALE"
+      width="100%"
+    />
+  </a>
+</td>
+<td align="center" valign="middle" width="33%">
   <a href="https://dev.to/francistrdev/francistrdev-will-return-2icj">
     <img
       src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F86myasotwrxpon58salt.png"
@@ -85,17 +94,18 @@
     />
   </a>
 </td>
-<td align="center" valign="middle" width="33%">
-  <a href="https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55">
-    <img
-      src="https://media2.dev.to/dynamic/image/width=600,height=300,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F56pz7jx3wos52f74f9z7.jpg"
-      alt="DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!"
-      width="100%"
-    />
-  </a>
-</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%" height="72">
+  <strong>
+    <a
+      href="https://dev.to/francistrdev/monthly-dev-report-grand-finale-343a"
+      title="Monthly Dev Report: GRAND FINALE"
+    >
+      Monthly Dev Report: GRAND FINALE
+    </a>
+  </strong>
+</td>
 <td align="center" valign="top" width="33%" height="72">
   <strong>
     <a
@@ -116,18 +126,15 @@
     </a>
   </strong>
 </td>
-<td align="center" valign="top" width="33%" height="72">
-  <strong>
-    <a
-      href="https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55"
-      title="DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!"
-    >
-      DEVengers Pushing to the Theoretical Limits with Exclusive…
-    </a>
-  </strong>
-</td>
 </tr>
 <tr>
+<td align="center" valign="middle" width="33%" height="32">
+  <sub>
+    📅 Dec 31
+    &nbsp;•&nbsp;
+    ⏱️ 2 min read
+  </sub>
+</td>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>
     📅 Dec 23
@@ -142,15 +149,15 @@
     ⏱️ 2 min read
   </sub>
 </td>
-<td align="center" valign="middle" width="33%" height="32">
-  <sub>
-    📅 Dec 7
-    &nbsp;•&nbsp;
-    ⏱️ 4 min read
-  </sub>
-</td>
 </tr>
 <tr>
+<td align="center" valign="middle" width="33%" height="32">
+  <sub>
+    ❤️ 31
+    &nbsp;•&nbsp;
+    💬 5
+  </sub>
+</td>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>
     ❤️ 86
@@ -163,13 +170,6 @@
     ❤️ 108
     &nbsp;•&nbsp;
     💬 31
-  </sub>
-</td>
-<td align="center" valign="middle" width="33%" height="32">
-  <sub>
-    ❤️ 154
-    &nbsp;•&nbsp;
-    💬 45
   </sub>
 </td>
 </tr>
