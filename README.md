@@ -130,21 +130,21 @@
 <tr>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>
-    📅 Dec 31
+    📅 Dec 31 &#39;26
     &nbsp;•&nbsp;
     ⏱️ 2 min read
   </sub>
 </td>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>
-    📅 Dec 23
+    📅 Dec 23 &#39;26
     &nbsp;•&nbsp;
     ⏱️ 1 min read
   </sub>
 </td>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>
-    📅 Dec 15
+    📅 Dec 15 &#39;26
     &nbsp;•&nbsp;
     ⏱️ 2 min read
   </sub>
@@ -153,9 +153,9 @@
 <tr>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>
-    ❤️ 31
+    ❤️ 56
     &nbsp;•&nbsp;
-    💬 5
+    💬 8
   </sub>
 </td>
 <td align="center" valign="middle" width="33%" height="32">
